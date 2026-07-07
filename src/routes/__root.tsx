@@ -77,14 +77,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Texas Roofing & Construction — Premium Roofing Contractors" },
+      { title: "Texas Roofing & Construction  Premium Roofing Contractors in Texas" },
       {
         name: "description",
         content:
           "Licensed & insured roofing experts serving Texas. Roof replacement, storm damage, metal & shingle roofing. 5-star rated. Free estimates.",
       },
       { name: "author", content: "Texas Roofing & Construction" },
-      { property: "og:title", content: "Texas Roofing & Construction — Premium Roofing Contractors" },
+      { property: "og:title", content: "Texas Roofing & Construction  Premium Roofing Contractors in Texas" },
       {
         property: "og:description",
         content:
@@ -92,6 +92,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Texas Roofing & Construction  Premium Roofing Contractors in Texas" },
+      { name: "description", content: "Licensed & insured Texas roofing experts. Roof replacement, storm damage repair, metal & shingle roofing, insurance claims. 5-star rated. Free estimates." },
+      { property: "og:description", content: "Licensed & insured Texas roofing experts. Roof replacement, storm damage repair, metal & shingle roofing, insurance claims. 5-star rated. Free estimates." },
+      { name: "twitter:description", content: "Licensed & insured Texas roofing experts. Roof replacement, storm damage repair, metal & shingle roofing, insurance claims. 5-star rated. Free estimates." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/1700fb6d-59fb-41a1-a7df-e18f8485f862" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/1700fb6d-59fb-41a1-a7df-e18f8485f862" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
